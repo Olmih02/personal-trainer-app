@@ -1,0 +1,57 @@
+/* CustomerList.module.css */
+.container {
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: #1f2937;
+    margin: 2rem auto;       
+    max-width: 800px
+  }
+  
+  .header {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 700;
+    color: #4f46e5;      /* primary */
+    margin-bottom: 1rem;
+  }
+  
+  .filterInput {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    margin-bottom: 1rem;
+  }
+  
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .th, .td {
+    padding: 0.5rem;
+    border: 1px solid #d1d5db;
+  }
+  
+  .trHover:hover {
+    background-color: #f9fafb;
+  }
+
+  .select {
+    padding: 0.5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+  }
+  
+  .sortButton {
+    padding: 0.5rem;
+    background-color: #10b981; /* sama kuin secondary */
+    color: white;
+    border: none;
+    border-radius: 0.375rem;
+    cursor: pointer;
+  }
+  .sortButton:hover {
+    background-color: #059669;
+  }
