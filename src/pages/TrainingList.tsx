@@ -57,12 +57,12 @@ export function TrainingList() {
   // —————— JSX-renderöinti ——————
   return (
     <section className={styles.container}>
-      <h2 className={styles.header}>Trainings</h2>
+      <h2 className={styles.header}>Harjoitukset</h2>
 
       {/* Suodatus-input */}
       <input
         type="text"
-        placeholder="Filter by activity or customer…"
+        placeholder="Suodata aktiviteettin tai asiakkaan mukaan…"
         className={styles.filterInput}
         value={filter}
         onChange={e => setFilter(e.target.value)}
@@ -75,10 +75,10 @@ export function TrainingList() {
           value={sortKey}
           onChange={e => setSortKey(e.target.value)}
         >
-          <option value="date">Date</option>
-          <option value="activity">Activity</option>
-          <option value="customer.firstname">Customer First Name</option>
-          <option value="customer.lastname">Customer Last Name</option>
+          <option value="date">Päivämäärä</option>
+          <option value="activity">Aktiviteetti</option>
+          <option value="customer.firstname">Asiakkaan Etunimi</option>
+          <option value="customer.lastname">Asiakkaan Sukunimi</option>
         </select>
         <button
           className={styles.sortButton}
@@ -93,9 +93,9 @@ export function TrainingList() {
         <table className={styles.table}>
           <thead className="bg-gray-50">
             <tr>
-              <th className={styles.th}>Date</th>
-              <th className={styles.th}>Activity</th>
-              <th className={styles.th}>Customer</th>
+              <th className={styles.th}>Päivämäärä</th>
+              <th className={styles.th}>Aktiviteetti</th>
+              <th className={styles.th}>Asiakas</th>
             </tr>
           </thead>
           <tbody>

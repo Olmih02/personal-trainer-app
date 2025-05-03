@@ -11,7 +11,7 @@ export function NavBar() {
                     isActive ? "font-bold underline" : "text-gray-700"
                 }
             >
-                Customers
+                Asiakkaat
             </NavLink>
             <NavLink
                 to="/trainings"
@@ -19,7 +19,7 @@ export function NavBar() {
                     isActive ? "font-bold underline" : "text-gray-700"
                 }
             >
-                Trainings
+                Harjoitukset
             </NavLink>
         </nav>
     );
