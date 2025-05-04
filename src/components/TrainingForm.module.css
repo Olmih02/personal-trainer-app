@@ -1,0 +1,66 @@
+.backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+
+.form {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    min-width: 320px;
+    color: #111;
+}
+
+.title {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.25rem;
+    border: 1px solid #ccc;
+    border-radius: 0.25rem;
+}
+
+.buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 0.25rem;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background: #10b981;
+    color: white;
+}
+
+button[type="button"] {
+    background: #e5e7eb;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

@@ -4,4 +4,9 @@ export interface Customer {
     lastname: string;
     email: string;
     created: string;
+    phone: string;
+    streetaddress: string;
+    postcode: string;
+    city: string;
+    selfLink: string;
 }
